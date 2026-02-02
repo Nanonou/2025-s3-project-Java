@@ -30,7 +30,7 @@ public class App {
             // Paramètres de connexion MariaDB (phpMyAdmin)
             String host = "dwarves.iut-fbleau.fr";
             String user = "laportec";
-            String password = "ZsxwqA456";
+            String password = ""; // LE MDP A ÉTÉ RETIRÉ ICI (DONC l'appli ne fonctionne plus sans celui ci)
 
             ReminderStore store = new ReminderStore(host, user, password);
             MainWindow view = new MainWindow();
